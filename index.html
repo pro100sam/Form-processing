@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <section class="wrapper">
+      <header>Contact Us</header>
+
+      <main>
+        <h3 class="validationSpecialCharacters">
+          Поля, кроме email не должны содержать спецсимволы `@#$%&*()_+=
+        </h3>
+
+        <section class="main__name">
+          <div class="firstName main__firstName">
+            <label for="firstName__input" class="firstName__label"
+              >First Name *</label
+            >
+            <input type="text" id="firstName__input" required />
+          </div>
+          <div class="lastName main__lastName">
+            <label for="lastName__input" class="lastName__label"
+              >Last Name *</label
+            >
+            <input type="text" id="lastName__input" required />
+          </div>
+        </section>
+        <h3 class="validationEmpty">
+          Длина каждого поля должна быть от 5 до 30 символов
+        </h3>
+        <section class="email main__email">
+          <label for="email__input" class="email__label">Email Address *</label>
+          <input type="email" id="email__input" required />
+        </section>
+        <section class="queryType main__queryType">
+          <div class="queryType__label">Query Type *</div>
+          <div class="queryType__options">
+            <div class="generalEnquiry queryType__generalEnquiry">
+              <label for="generalEnquiry__input" class="generalEnquiry__label"
+                ><input
+                  type="radio"
+                  id="generalEnquiry__input"
+                  name="ass"
+                  required
+                />
+
+                <span>General Enquiry</span></label
+              >
+            </div>
+            <div class="supportRequest queryType__supportRequest">
+              <label for="supportRequest__input" class="supportRequest__label"
+                ><input
+                  type="radio"
+                  id="supportRequest__input"
+                  name="ass"
+                  required
+                />
+
+                <span>Support Request</span></label
+              >
+            </div>
+          </div>
+        </section>
+
+        <section class="message main__message">
+          <label for="message" class="message__label">Message *</label>
+          <textarea class="message__textarea" required id="message"></textarea>
+        </section>
+        <div class="consent main__consent">
+          <label for="consent__input" class="consent__label">
+            <input type="checkbox" id="consent__input" />
+            <p>I consent to being contacted by the team *</p></label
+          >
+        </div>
+
+        <div class="main__submit">Submit</div>
+      </main>
+    </section>
+  </body>
+</html>
