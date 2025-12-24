@@ -1,0 +1,279 @@
+@font-face {
+  font-family: Karla-Bold;
+  src: url(fonts/static/Karla-Bold.ttf);
+}
+
+@font-face {
+  font-family: Karla-Regular;
+  src: url(fonts/static/Karla-Regular.ttf);
+}
+
+:root {
+  --c1: #e0f1e8;
+  --c2: #fff;
+  --c3: #2a4144;
+  --c4: #86a2a5;
+  --c5: #0c7d69;
+  --c6: #000000;
+  --c7: #ff0000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+label {
+  font-family: Karla-Regular;
+  font-size: 16px;
+  line-height: 150%;
+  color: var(--c3);
+  width: 100%;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--c1);
+  max-width: 656px;
+  height: 820px;
+  margin: 0 auto;
+  padding: 40px;
+  border-radius: 16px;
+  margin-top: 128px;
+  margin-bottom: 128px;
+}
+
+@media (max-width: 656px) {
+  .wrapper {
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 510px) {
+  .wrapper {
+    max-width: 321px;
+  }
+}
+
+@media (max-width: 320px) {
+  .wrapper {
+    max-width: none;
+    margin: 0;
+    height: 100%;
+  }
+
+  .firstName__label,
+  #firstName__input,
+  .lastName__label,
+  #lastName__input {
+    width: 200%;
+  }
+
+  .main__email {
+    margin-bottom: 0 !important;
+    margin-top: 140px !important;
+  }
+  .queryType__options {
+    flex-direction: column;
+  }
+
+  .queryType__generalEnquiry,
+  .queryType__supportRequest {
+    width: 100% !important;
+    display: block !important;
+  }
+}
+
+header {
+  font-family: Karla-Bold;
+  font-size: 32px;
+  letter-spacing: -1px;
+  color: var(--c3);
+  margin-bottom: 32px;
+}
+
+#firstName__input,
+#lastName__input,
+#email__input,
+.message__textarea {
+  color: var(--c4);
+  border: 1px solid var(--c4);
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.main__name,
+.main__queryType,
+.main__email {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.main__name {
+  display: flex;
+  height: 83px;
+}
+
+@media (max-width: 320px) {
+  .main__name {
+    flex-direction: column;
+  }
+}
+
+#firstName__input,
+#lastName__input,
+#email__input {
+  height: 51px;
+}
+
+.main__firstName {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin-right: 16px;
+}
+
+.main__lastName {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+
+#email__input {
+  width: 100%;
+}
+
+.queryType__options {
+  display: flex;
+}
+
+.queryType__generalEnquiry,
+.queryType__supportRequest {
+  display: flex;
+  width: 50%;
+  height: 51px;
+  accent-color: var(--c5);
+  background-color: var(--c2);
+  border-radius: 8px;
+  border: 1px solid var(--c2);
+}
+
+.queryType__generalEnquiry {
+  margin-right: 16px;
+}
+
+.supportRequest__label,
+.generalEnquiry__label {
+  display: flex;
+  align-items: center;
+  height: 51px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#generalEnquiry__input,
+#supportRequest__input {
+  color: var(--c4);
+  border: 1px solid var(--c4);
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 8px;
+  height: 20px;
+  margin-right: 14px;
+  margin-left: 20px;
+}
+
+.supportRequest__label:checked {
+  background-color: var(--c5);
+}
+
+.queryType__label,
+.validationEmpty,
+.validationSpecialCharacters {
+  font-family: Karla-Regular;
+  font-size: 16px;
+  line-height: 150%;
+  color: var(--c3);
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.validationEmpty,
+.validationSpecialCharacters {
+  color: var(--c1);
+  text-align: center;
+  margin-top: -22px;
+  margin-bottom: -25px;
+}
+
+.validationSpecialCharacters {
+  margin-top: -40px;
+  margin-bottom: -30px;
+}
+
+.main__message {
+  display: flex;
+  flex-direction: column;
+}
+
+.message__textarea {
+  height: 105px;
+  resize: none;
+}
+
+.main__consent {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.consent__label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+#consent__input {
+  margin-right: 16px;
+  height: 18px;
+  accent-color: var(--c5);
+  font-family: Karla-Bold;
+  font-size: 18px;
+  line-height: 150%;
+  color: var(--c2);
+  background-color: var(--c5);
+  height: 59px;
+  border-radius: 16px;
+}
+
+#consent__input:hover {
+  background-color: color-mix(in srgb, var(--c5) 66%, var(--c6) 34%);
+}
+
+#firstName__input:hover,
+#lastName__input:hover,
+#email__input:hover,
+.queryType__generalEnquiry:hover,
+.queryType__supportRequest:hover,
+.message__textarea:hover {
+  border: 1px solid var(--c5);
+}
+
+.main__submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Karla-Regular;
+  font-size: 16px;
+  line-height: 150%;
+  color: var(--c2);
+  border: 1px solid var(--c4);
+  cursor: pointer;
+  width: 150px;
+  height: 50px;
+  margin: 0 auto;
+  background-color: var(--c5);
+}
